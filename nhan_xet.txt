@@ -1,0 +1,5 @@
+* Nhận xét:
+
+1. Với ảnh face, khi cân bằng histogram trên từng kênh màu BGR thì ảnh sáng lên khá rõ, nhất là vùng mặt và nền phía sau. Tuy nhiên màu da bị nhạt đi một chút và ảnh hơi lạnh hơn so với ảnh gốc. Còn với HSV, ảnh thay đổi nhẹ hơn, độ sáng và tương phản có tăng nhưng màu sắc vẫn giữ tự nhiên hơn, đặc biệt ở vùng da mặt.
+
+2. Với ảnh mountain, kết quả cũng tương tự. Ảnh xử lý bằng BGR có độ tương phản tăng mạnh, bầu trời, núi và cây cối nổi bật hơn nhưng màu bị đẩy lên khá gắt, nhìn rực hơn ảnh gốc. Trong khi đó, ảnh xử lý bằng HSV vẫn làm ảnh rõ hơn và sáng hơn, nhưng màu sắc hài hòa hơn, không bị lệch nhiều như cách cân bằng trên từng kênh màu.
